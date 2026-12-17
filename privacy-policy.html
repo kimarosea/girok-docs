@@ -54,7 +54,7 @@
 <main>
 <h1>기록 (Girok) 개인정보 처리방침 / Privacy Policy</h1>
 <ul>
-<li><strong>최종 수정일 / Last updated</strong>: 2026-11-29
+<li><strong>최종 수정일 / Last updated</strong>: 2026-12-17
 </li>
 <li><strong>적용 버전 / Applies to</strong>: 기록 (Girok) for iOS v1.1.0 이상
 </li>
@@ -69,7 +69,7 @@
 <table>
 <tr><th>데이터</th><th>저장 위치</th></tr>
 <tr><td>일정, 할 일, 기록(모든 판본 이력 포함), 빠른 입력 원문</td><td>기기 내 앱 전용 저장소의 로컬 데이터베이스</td></tr>
-<tr><td>기록의 작성 위치·장소 좌표 (켠 경우에만)</td><td>기기 내 로컬 데이터베이스</td></tr>
+<tr><td>기록의 작성 위치(켠 경우에만), 기록·일정·빠른 입력 원문에 고른 장소의 이름·좌표</td><td>기기 내 로컬 데이터베이스</td></tr>
 <tr><td>첨부 사진, 입력에 사용한 사진 원본</td><td>기기 내 앱 전용 파일 저장소</td></tr>
 <tr><td>앱 설정</td><td>기기 내 사용자 기본 설정</td></tr>
 <tr><td>위젯 요약 파일·위젯 할 일 체크 요청</td><td>기기 내 앱 그룹(App Group) 저장소</td></tr>
@@ -125,14 +125,14 @@
 <tr><td><strong>Apple 미리알림</strong> (<code>NSRemindersUsageDescription</code>)</td><td>설정에서 연동을 켜면 앱의 할 일과 Apple 미리알림을 양방향으로 맞춥니다. 미리알림 항목은 앱의 할 일 목록으로 가져와 기기 안에 저장됩니다</td><td>할 일은 앱 안에만 있습니다</td></tr>
 <tr><td><strong>사진 선택</strong> (시스템 <code>PhotosPicker</code>)</td><td>여러분이 직접 고른 사진만 받습니다. 전체 사진 보관함 접근 권한은 필요하지 않습니다</td><td>사진 첨부와 사진 입력을 쓸 수 없습니다</td></tr>
 <tr><td><strong>카메라</strong> (<code>NSCameraUsageDescription</code>)</td><td>기록에 첨부할 사진을 촬영합니다</td><td>사진 보관함에서 첨부할 수 있습니다</td></tr>
-<tr><td><strong>위치</strong> (<code>NSLocationWhenInUseUsageDescription</code>)</td><td>설정을 켜거나 편집 화면에서 현재 위치를 누른 경우에만 기록의 작성 위치·장소 좌표를 저장합니다</td><td>위치 기능만 쓸 수 없습니다</td></tr>
+<tr><td><strong>위치</strong> (<code>NSLocationWhenInUseUsageDescription</code>)</td><td>설정을 켰을 때 작성 위치를 저장하고, 장소 화면에서 <code>현재 위치로</code>를 누르면 지도를 현재 위치로 옮깁니다</td><td>위치 기능만 쓸 수 없습니다</td></tr>
 </table>
 <ul>
 <li>캘린더·미리알림에 쓴 데이터는 기기 설정에 따라 Apple iCloud로 동기화될 수 있으며, 여기에는 Apple의 개인정보 처리방침이 적용됩니다.
 </li>
 <li>화면에 함께 보여 주는 Apple 캘린더 일정은 앱 데이터베이스에 복제·저장하지 않습니다.
 </li>
-<li>기록 편집 화면의 <code>위치</code>는 <strong>Apple 지도</strong>를 보여 줍니다. 지도를 그리기 위해 보고 있는 지역의 지도 타일을 Apple 서버에서 받아오며, 여기에는 Apple의 개인정보 처리방침이 적용됩니다. 장소 검색·주소 변환은 하지 않으며, 고른 좌표와 기록 내용은 전송되지 않습니다.
+<li>장소를 고르는 <code>위치</code> 화면과 기록·일정의 작은 지도는 <strong>Apple 지도</strong>를 씁니다. 지도를 그리기 위해 보고 있는 지역의 지도 타일을 Apple 서버에서 받아오며, 여기에는 Apple의 개인정보 처리방침이 적용됩니다. 여러분이 검색창에 직접 입력해 검색할 때만 그 검색어를, 지도에서 핀을 골라 완료할 때만 그 좌표 하나의 주소를 Apple에 요청합니다. 지도를 움직이는 동안이나 입력을 보낸 순간의 작성 위치는 보내지 않으며, 기록 내용은 전송되지 않습니다. 개발자 서버로는 아무것도 가지 않습니다.
 </li>
 </ul>
 <h3>7. 추적·광고·분석: 없음</h3>
@@ -184,7 +184,7 @@
 <table>
 <tr><th>Data</th><th>Location</th></tr>
 <tr><td>Events, to-dos, records (with every revision), Quick Capture input text</td><td>Local database inside the app's private container</td></tr>
-<tr><td>A record's writing location and place coordinates (only if enabled)</td><td>Local database</td></tr>
+<tr><td>A record's writing location (only if enabled), and the name and coordinates of places you pick for records, events, and Quick Capture text</td><td>Local database</td></tr>
 <tr><td>Attached photos and photos used as input</td><td>Local file storage inside the app's container</td></tr>
 <tr><td>App settings</td><td>On-device user defaults</td></tr>
 <tr><td>Widget summary file and widget to-do check requests</td><td>On-device App Group container</td></tr>
@@ -240,14 +240,14 @@
 <tr><td><strong>Apple Reminders</strong> (<code>NSRemindersUsageDescription</code>)</td><td>When enabled in Settings, keeps the app's to-dos and Apple Reminders in two-way sync; reminders are imported into the app's to-do list and stored on the device</td><td>To-dos stay in the app only</td></tr>
 <tr><td><strong>Photo Selection</strong> (System <code>PhotosPicker</code>)</td><td>Receives only the photo you pick; no full photo library access required</td><td>No photo attachments or photo input</td></tr>
 <tr><td><strong>Camera</strong> (<code>NSCameraUsageDescription</code>)</td><td>Takes photos to attach to records</td><td>Photos can still be attached from the library</td></tr>
-<tr><td><strong>Location</strong> (<code>NSLocationWhenInUseUsageDescription</code>)</td><td>Only when you turn on the setting or tap current location in the editor, saves a record's writing location or a place's coordinates</td><td>Only location features are unavailable</td></tr>
+<tr><td><strong>Location</strong> (<code>NSLocationWhenInUseUsageDescription</code>)</td><td>Saves the writing location when you turn on the setting, and moves the map to where you are when you tap current location in the place sheet</td><td>Only location features are unavailable</td></tr>
 </table>
 <ul>
 <li>Data written to Calendar or Reminders may sync via Apple iCloud according to your device settings, subject to Apple's Privacy Policy.
 </li>
 <li>Apple Calendar events shown in the app are never copied into the app database.
 </li>
-<li>The editor's <code>Location</code> sheet shows <strong>Apple Maps</strong>. To draw the map, tiles for the area you are viewing are downloaded from Apple, subject to Apple's Privacy Policy. There is no place search or address lookup, and the coordinates you pick and your record content are never sent.
+<li>The <code>Location</code> sheet for picking a place and the small maps in records and events use <strong>Apple Maps</strong>. To draw the map, tiles for the area you are viewing are downloaded from Apple, subject to Apple's Privacy Policy. Only when you type into the search field and search is that search text sent to Apple, and only when you pick a pin and tap Done is the address of that one coordinate requested. Nothing is sent while you move the map, your writing location is never sent, and your record content is never sent. Nothing goes to the developer's servers.
 </li>
 </ul>
 <h3>7. No tracking, ads, or analytics</h3>
